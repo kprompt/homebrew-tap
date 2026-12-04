@@ -5,21 +5,21 @@
 class Kprompt < Formula
   desc "The AI Runtime for Kubernetes: natural language to reviewable, approve-before-apply plans"
   homepage "https://kprompt.ai"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kprompt/kprompt/releases/download/v1.0.0/kprompt_1.0.0_darwin_amd64.tar.gz"
-      sha256 "4a04309e582fa25cb12ff491610f317b66a8e8f08167e8f4a3012e4f6cf145db"
+      url "https://github.com/kprompt/kprompt/releases/download/v1.1.0/kprompt_1.1.0_darwin_amd64.tar.gz"
+      sha256 "535cf47ccda46e6ee84a852820231c7b571525f6b76d0e8c642e278570a0cc62"
 
       define_method(:install) do
         bin.install "kprompt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kprompt/kprompt/releases/download/v1.0.0/kprompt_1.0.0_darwin_arm64.tar.gz"
-      sha256 "f5c47fb21c512e33cf9028a3adc6ae80f742f7a4d773531f25c7cf20564bb6af"
+      url "https://github.com/kprompt/kprompt/releases/download/v1.1.0/kprompt_1.1.0_darwin_arm64.tar.gz"
+      sha256 "89c72cfbc966e74291c5d2703bd48184e0db2ca2891011bedd7ff4660ec56fdf"
 
       define_method(:install) do
         bin.install "kprompt"
@@ -29,15 +29,15 @@ class Kprompt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kprompt/kprompt/releases/download/v1.0.0/kprompt_1.0.0_linux_amd64.tar.gz"
-      sha256 "529ea84729c1808122c40f591758251aa124dd4d1de83572395fcb2fdce96a1f"
+      url "https://github.com/kprompt/kprompt/releases/download/v1.1.0/kprompt_1.1.0_linux_amd64.tar.gz"
+      sha256 "8b946e5a93c15bb2d93731945553468a861e1bf590b7ed27f325ce6abb0b64fd"
       define_method(:install) do
         bin.install "kprompt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kprompt/kprompt/releases/download/v1.0.0/kprompt_1.0.0_linux_arm64.tar.gz"
-      sha256 "c00ec7ace88de5123adc510e90d456b87556a982f50a595f1c3ce8ac788bc8d8"
+      url "https://github.com/kprompt/kprompt/releases/download/v1.1.0/kprompt_1.1.0_linux_arm64.tar.gz"
+      sha256 "21277b061f2f745f85f8da178885746090248553b613a012945873b9ecbf0ad1"
       define_method(:install) do
         bin.install "kprompt"
       end
